@@ -1,0 +1,805 @@
+{
+   "name":"Opinion Native Page",
+   "data":{
+      "header":{
+         "header_name":"EXPRESS OPINION",
+         "header_link":"https://indianexpress.com/wp-json/wp/v2/list/category/opinion/",
+         "subheader_text":"BECAUSE THE TRUTH INVOLVES US ALL",
+         "menu":[
+            {
+               "name":"Editorials",
+               "menu_link":"https://indianexpress.com/wp-json/wp/v2/list/category/editorials/",
+               "slug":"editorials"
+            },
+            {
+               "name":"Columns",
+               "menu_link":"https://indianexpress.com/wp-json/wp/v2/list/category/columns/",
+               "slug":"columns"
+            },
+            {
+               "name":"THE EXPRESS VIEW",
+               "menu_link":"https://indianexpress.com/wp-json/wp/v2/list/category/editorials/",
+               "slug":"editorials"
+            },
+            {
+               "name":"FORTY YEARS AGO",
+               "menu_link":"https://indianexpress.com/wp-json/wp/v2/list/category/40-years-ago/",
+               "slug":"40-years-ago"
+            },
+            {
+               "name":"MORE FROM OPINION",
+               "menu_link":"https://indianexpress.com/wp-json/wp/v2/list/category/opinion/",
+               "slug":"opinion"
+            }
+         ]
+      },
+      "page_sections":[
+         {
+            "section_title":"CARTOON",
+            "section_link":"https://indianexpress.com/wp-json/wp/v2/list/photos/e-p-unny-cartoons-gallery/0/1",
+            "section_image":"",
+            "slug":"e-p-unny-cartoons-gallery",
+            "sequence":1,
+            "block_type":"WIDGET_CARTOON",
+            "items":[
+               {
+                  "id":"10508327",
+                  "title":"Business As Usual by E P Unny, February 2026",
+                  "headline":"Business As Usual by E P Unny, February 2026",
+                  "post_date":"2026-02-02 06:20:56",
+                  "post_modified":"2026-02-02 06:20:56",
+                  "introduction":"",
+                  "cat_prefix":"ie_picture_gallery_section",
+                  "parentsection":"E. P. Unny Cartoons Gallery",
+                  "childsection":"",
+                  "posttype":"picture-gallery",
+                  "slug":"business-as-usual-by-e-p-unny-february-2026",
+                  "display_author":[
+                     
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":128456993,
+                        "name":"maneeshkarki02",
+                        "slug":"maneeshkarki02"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/photos/e-p-unny-cartoons-gallery/business-as-usual-by-e-p-unny-february-2026/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"no",
+                  "is_paywall":"no",
+                  "is_date_paywall":"no",
+                  "is_exclusive":"no",
+                  "show_published_time":"no",
+                  "is_premium_sections":"no",
+                  "displayStoryTime":"2026-02-02 06:20:56",
+                  "displayImageUrl":"https://images.indianexpress.com/2026/02/410-cartoon.jpg",
+                  "duration":""
+               }
+            ]
+         },
+         {
+            "section_title":"",
+            "section_link":"",
+            "section_image":"",
+            "slug":"",
+            "sequence":2,
+            "block_type":"WIDGET_CARD_LIST",
+            "items":[
+               {
+                  "id":"10509324",
+                  "title":"QA Priority Headline Check - Bangladesh had a grievance. Pakistan’s world cup protest is only theatre",
+                  "headline":"QA Priority Headline Check - Bangladesh had a grievance. Pakistan’s world cup protest is only theatre",
+                  "post_date":"2026-02-02 17:01:33",
+                  "post_modified":"2026-02-12 18:04:13",
+                  "introduction":"The boycott fails even on its own terms. Pakistan will play all their other matches in Sri Lanka, making this selective protest impossible to justify on security grounds",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Columns",
+                  "posttype":"article",
+                  "slug":"india-pakistan-bangladesh-cricket-politics-t20-world-cup-boycott-10509324",
+                  "display_author":[
+                     
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":167763771,
+                        "name":"aakashjoshi",
+                        "slug":"aakashjoshi"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/columns/india-pakistan-bangladesh-cricket-politics-t20-world-cup-boycott-10509324/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"no",
+                  "is_paywall":"no",
+                  "is_date_paywall":"no",
+                  "is_exclusive":"no",
+                  "show_published_time":"no",
+                  "is_premium_sections":"no",
+                  "displayStoryTime":"2026-02-12 18:04:13",
+                  "displayImageUrl":"https://indian-express-develop.go-vip.net/wp-includes/images/media/default.svg",
+                  "duration":""
+               },
+               {
+                  "id":"10509092",
+                  "title":"Once, Indian and Pakistani cricket was a bridge between people. Now, it's part of the jingoism",
+                  "headline":"Once, Indian and Pakistani cricket was a bridge between people. Now, it's part of the jingoism",
+                  "post_date":"2026-02-02 15:03:49",
+                  "post_modified":"2026-02-02 18:36:04",
+                  "introduction":"The handshake row at the Asia Cup signalled that the political bitterness had spilt over onto the field. And now, the continuing sordidness over the T20 World Cup — the announcement that the Pakistan team won’t play India is the latest — bodes ill for the health of the game itself",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Columns",
+                  "posttype":"article",
+                  "slug":"india-pakistan-cricket-jingoism-pakistan-cricket-t20-world-cup-10509092",
+                  "display_author":[
+                     {
+                        "name":"Kaushik Das Gupta",
+                        "slug":"kaushik-das-gupta",
+                        "userid":4651728,
+                        "img":"https://images.indianexpress.com/2017/05/kaushik-dasgupta.jpg",
+                        "is_web_author":"no"
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":167763818,
+                        "name":"abhikbhattacharya",
+                        "slug":"abhikbhattacharya"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/columns/india-pakistan-cricket-jingoism-pakistan-cricket-t20-world-cup-10509092/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"no",
+                  "is_paywall":"no",
+                  "is_date_paywall":"no",
+                  "is_exclusive":"no",
+                  "show_published_time":"no",
+                  "is_premium_sections":"no",
+                  "displayStoryTime":"2026-02-02 18:36:04",
+                  "displayImageUrl":"https://images.indianexpress.com/2022/07/ind-vs-pak-4.jpg",
+                  "duration":""
+               },
+               {
+                  "id":"10507755",
+                  "title":"From the Opinions Editor: Six school friends in Moradabad, one burqa and what happens when polarisation travels from podiums to pavements",
+                  "headline":"From the Opinions Editor: Six school friends in Moradabad, one burqa and what happens when polarisation travels from podiums to pavements",
+                  "post_date":"2026-02-01 19:33:36",
+                  "post_modified":"2026-02-01 19:33:37",
+                  "introduction":"The UP girls deserve to know that friendship is indeed bigger than fear, that ordinary life, with its shared jokes, borrowed clothes and impromptu plans, is where informal networks of solidarities are built",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Columns",
+                  "posttype":"article",
+                  "slug":"burqa-row-moradabad-schood-friends-10507755",
+                  "display_author":[
+                     {
+                        "name":"Paromita Chakrabarti",
+                        "slug":"paromita-chakrabarti",
+                        "userid":1951676,
+                        "img":"https://images.indianexpress.com/2013/12/Paromita-Chakrabarti.jpeg?resize=450,450",
+                        "is_web_author":"no"
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":167763455,
+                        "name":"chithiraraju",
+                        "slug":"chithiraraju"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/columns/burqa-row-moradabad-schood-friends-10507755/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"yes",
+                  "is_paywall":"yes",
+                  "is_date_paywall":"no",
+                  "is_exclusive":"no",
+                  "show_published_time":"no",
+                  "is_premium_sections":"no",
+                  "displayStoryTime":"2026-02-01 19:33:37",
+                  "displayImageUrl":"https://images.indianexpress.com/2026/02/burqa-row.jpg",
+                  "duration":""
+               },
+               {
+                  "id":"10457286",
+                  "title":"SIR could roll back decades of progress in women’s political participation",
+                  "headline":"SIR could roll back decades of progress in women’s political participation",
+                  "post_date":"2026-01-06 06:54:01",
+                  "post_modified":"2026-02-13 12:24:58",
+                  "introduction":"Women have been excluded for being ‘absent/shifted’. An overwhelming proportion are married whose names have been deleted from their maternal home, but not included in their married home.",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Columns",
+                  "posttype":"article",
+                  "slug":"sir-could-roll-back-decades-of-progress-in-womens-political-participation-10457286",
+                  "display_author":[
+                     {
+                        "name":"Coomi Kapoor",
+                        "slug":"coomi-kapoor",
+                        "userid":1928376,
+                        "img":"https://images.indianexpress.com/2013/12/coomi-kapoor-02.jpg",
+                        "is_web_author":"no"
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":128456993,
+                        "name":"maneeshkarki02",
+                        "slug":"maneeshkarki02"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/columns/sir-could-roll-back-decades-of-progress-in-womens-political-participation-10457286/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"yes",
+                  "is_paywall":"yes",
+                  "is_date_paywall":"yes",
+                  "is_exclusive":"no",
+                  "show_published_time":"no",
+                  "is_premium_sections":"yes",
+                  "displayStoryTime":"2026-02-13 12:24:58",
+                  "displayImageUrl":"https://images.indianexpress.com/2026/01/Opinion4_6th-Jan.jpg",
+                  "duration":""
+               }
+            ]
+         },
+         {
+            "section_title":"THE EXPRESS VIEW",
+            "section_link":"https://indianexpress.com/wp-json/wp/v2/list/category/editorials/",
+            "section_image":"",
+            "slug":"editorials",
+            "sequence":3,
+            "block_type":"WIDGET_WITH_LOGO",
+            "items":[
+               {
+                  "id":"10507944",
+                  "title":"Budget moves forward with future as focus but ducks key reforms",
+                  "headline":"Budget moves forward with future as focus but ducks key reforms",
+                  "post_date":"2026-02-02 07:22:58",
+                  "post_modified":"2026-02-02 07:22:58",
+                  "introduction":"The conviction that the Modi government showed in signing FTAs needs replication when it comes to domestic economy and governance",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Editorials",
+                  "posttype":"article",
+                  "slug":"budget-moves-forward-with-future-as-focus-but-ducks-key-reforms-10507944",
+                  "display_author":[
+                     {
+                        "userid":0,
+                        "name":"Editorial",
+                        "slug":"noslug",
+                        "img":"https://images.indianexpress.com/2025/09/flame-icon-200.png",
+                        "is_web_author":""
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":128456993,
+                        "name":"maneeshkarki02",
+                        "slug":"maneeshkarki02"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/editorials/budget-moves-forward-with-future-as-focus-but-ducks-key-reforms-10507944/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"no",
+                  "is_paywall":"no",
+                  "is_date_paywall":"no",
+                  "is_exclusive":"yes",
+                  "show_published_time":"no",
+                  "is_premium_sections":"no",
+                  "displayStoryTime":"2026-02-02 07:22:24",
+                  "displayImageUrl":"https://images.indianexpress.com/2026/02/Express-view-Copy.jpeg",
+                  "duration":""
+               },
+               {
+                  "id":"10504338",
+                  "title":"RTI disclosure isn’t ideal curiosity, it enables good governance",
+                  "headline":"RTI disclosure isn’t ideal curiosity, it enables good governance",
+                  "post_date":"2026-01-31 07:06:46",
+                  "post_modified":"2026-01-31 07:06:46",
+                  "introduction":"The law’s roles in exposing major scams — the Vyapam scam and the Adarsh Housing Society scam, for instance – is a testimony to its role as a governance enhancer. The Act has also been used to question the RBI during the banking scams\r\n\r\n\r\n",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Editorials",
+                  "posttype":"article",
+                  "slug":"rti-disclosure-isnt-ideal-curiosity-it-enables-good-governance-10504338",
+                  "display_author":[
+                     {
+                        "userid":0,
+                        "name":"Editorial",
+                        "slug":"noslug",
+                        "img":"https://images.indianexpress.com/2025/09/flame-icon-200.png",
+                        "is_web_author":""
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":167763446,
+                        "name":"saurajitmazumdar",
+                        "slug":"saurajitmazumdar"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/editorials/rti-disclosure-isnt-ideal-curiosity-it-enables-good-governance-10504338/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"no",
+                  "is_paywall":"no",
+                  "is_date_paywall":"no",
+                  "is_exclusive":"yes",
+                  "show_published_time":"no",
+                  "is_premium_sections":"no",
+                  "displayStoryTime":"2026-01-31 07:06:25",
+                  "displayImageUrl":"https://images.indianexpress.com/2026/01/edit_68a568.jpeg",
+                  "duration":""
+               },
+               {
+                  "id":"10504341",
+                  "title":"Arijit Singh and The Kinks remind us about the importance of peace of mind",
+                  "headline":"Arijit Singh and The Kinks remind us about the importance of peace of mind",
+                  "post_date":"2026-01-31 07:06:12",
+                  "post_modified":"2026-01-31 07:06:42",
+                  "introduction":"It may be an elusive goal in a world that’s going to the stress-inducing dogs, but the resolve to seek it in defiance of pressures, expectations and even one’s own professional ego is to be admired",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Editorials",
+                  "posttype":"article",
+                  "slug":"arijit-singh-and-the-kinks-remind-us-about-the-importance-of-peace-of-mind-10504341",
+                  "display_author":[
+                     {
+                        "userid":0,
+                        "name":"Editorial",
+                        "slug":"noslug",
+                        "img":"https://images.indianexpress.com/2025/09/flame-icon-200.png",
+                        "is_web_author":""
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":167763446,
+                        "name":"saurajitmazumdar",
+                        "slug":"saurajitmazumdar"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/editorials/arijit-singh-and-the-kinks-remind-us-about-the-importance-of-peace-of-mind-10504341/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"no",
+                  "is_paywall":"no",
+                  "is_date_paywall":"no",
+                  "is_exclusive":"yes",
+                  "show_published_time":"no",
+                  "is_premium_sections":"no",
+                  "displayStoryTime":"2026-01-31 07:06:42",
+                  "displayImageUrl":"https://images.indianexpress.com/2026/01/edit_a96d41.jpeg",
+                  "duration":""
+               },
+               {
+                  "id":"10504340",
+                  "title":"In Uttarakhand, judiciary protects citizens from executive overreach",
+                  "headline":"In Uttarakhand, judiciary protects citizens from executive overreach",
+                  "post_date":"2026-01-31 07:06:10",
+                  "post_modified":"2026-01-31 07:06:31",
+                  "introduction":"Of the 62 cases registered under the so-called “anti-conversion” law in the last seven years, ‘The Indian Express’ obtained the court records of 51. Of these, only five have completed trials, and in all of them, the accused were acquitted\r\n\r\n\r\n",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Editorials",
+                  "posttype":"article",
+                  "slug":"in-uttarakhand-judiciary-protects-citizens-from-executive-overreach-10504340",
+                  "display_author":[
+                     {
+                        "userid":0,
+                        "name":"Editorial",
+                        "slug":"noslug",
+                        "img":"https://images.indianexpress.com/2025/09/flame-icon-200.png",
+                        "is_web_author":""
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":167763446,
+                        "name":"saurajitmazumdar",
+                        "slug":"saurajitmazumdar"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/editorials/in-uttarakhand-judiciary-protects-citizens-from-executive-overreach-10504340/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"no",
+                  "is_paywall":"no",
+                  "is_date_paywall":"no",
+                  "is_exclusive":"yes",
+                  "show_published_time":"no",
+                  "is_premium_sections":"no",
+                  "displayStoryTime":"2026-01-31 07:06:31",
+                  "displayImageUrl":"https://images.indianexpress.com/2026/01/edit_f66ef3.jpeg",
+                  "duration":""
+               }
+            ]
+         },
+         {
+            "section_title":"LATEST FROM OUR COLUMNISTS",
+            "section_link":"https://indianexpress.com/wp-json/wp/v2/list/category/columns/",
+            "section_image":"",
+            "slug":"columns",
+            "sequence":4,
+            "block_type":"WIDGET_WITH_AUTHOR",
+            "items":[
+               {
+                  "id":"10493075",
+                  "title":"Inside Track: Getting in the Groove",
+                  "headline":"Inside Track: Getting in the Groove",
+                  "post_date":"2026-01-25 07:17:27",
+                  "post_modified":"2026-01-25 14:36:01",
+                  "introduction":"Gor, 38, a naturalised American born in Tashkent to Russian parents, has risen rapidly through the Republican MAGA ranks, beginning as a student activist. He struck a chord with President Donald Trump through his skills at fundraising, organising events and as the informal disc jockey at Trump’s Mar-a-Lago estate.",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Columns",
+                  "posttype":"article",
+                  "slug":"inside-track-getting-in-the-groove-10493075",
+                  "display_author":[
+                     {
+                        "name":"Coomi Kapoor",
+                        "slug":"coomi-kapoor",
+                        "userid":1928376,
+                        "img":"https://images.indianexpress.com/2013/12/coomi-kapoor-02.jpg",
+                        "is_web_author":"no"
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":167763446,
+                        "name":"saurajitmazumdar",
+                        "slug":"saurajitmazumdar"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/columns/inside-track-getting-in-the-groove-10493075/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"yes",
+                  "is_paywall":"yes",
+                  "is_date_paywall":"no",
+                  "is_exclusive":"yes",
+                  "show_published_time":"no",
+                  "is_premium_sections":"yes",
+                  "displayStoryTime":"2026-01-25 14:36:01",
+                  "displayImageUrl":"https://images.indianexpress.com/2026/01/Opinion3_25th-Jan.jpg",
+                  "duration":""
+               },
+               {
+                  "id":"10509328",
+                  "title":"200 units of free power for 2.23 lakh J&K families: J&K LG Sinha greenlights NC’s big poll promise",
+                  "headline":"200 units of free power for 2.23 lakh J&K families: J&K LG Sinha greenlights NC’s big poll promise",
+                  "post_date":"2026-02-02 17:12:36",
+                  "post_modified":"2026-02-02 17:12:37",
+                  "introduction":"Providing 200 units of free electricity to every household was among the National Conference’s key electoral promises.",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"India",
+                  "childsection":"",
+                  "posttype":"article",
+                  "slug":"jk-lg-sinha-greenlights-ncs-big-poll-promise-free-power-10509328",
+                  "display_author":[
+                     {
+                        "name":"Arun Sharma",
+                        "slug":"arun-sharma",
+                        "userid":1952021,
+                        "img":"https://images.indianexpress.com/2025/03/Author-default.png",
+                        "is_web_author":"no"
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":167763923,
+                        "name":"nehamathew",
+                        "slug":"nehamathew"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/india/jk-lg-sinha-greenlights-ncs-big-poll-promise-free-power-10509328/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"no",
+                  "is_paywall":"no",
+                  "is_date_paywall":"no",
+                  "is_exclusive":"no",
+                  "show_published_time":"no",
+                  "is_premium_sections":"no",
+                  "displayStoryTime":"2026-02-02 17:12:37",
+                  "displayImageUrl":"https://images.indianexpress.com/2026/02/electricity.jpg",
+                  "duration":""
+               },
+               {
+                  "id":"10332669",
+                  "title":"C Raja Mohan writes | Trump’s visit to Asia: Flux in US-China ties has consequences for Asian nations",
+                  "headline":"C Raja Mohan writes | Trump’s visit to Asia: Flux in US-China ties has consequences for Asian nations",
+                  "post_date":"2026-02-12 06:08:25",
+                  "post_modified":"2026-02-13 11:13:34",
+                  "introduction":"Many worry Trump might sacrifice Taiwan or other Asian interests for a deal with China. Yet, signs from Trump's Asia tour suggest continuity as well as adjustment\r\n",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Columns",
+                  "posttype":"article",
+                  "slug":"c-raja-mohan-writes-trumps-visit-to-asia-flux-in-us-china-ties-has-consequences-for-asian-nations-10332669",
+                  "display_author":[
+                     {
+                        "name":"C. Raja Mohan",
+                        "slug":"c-raja-mohan",
+                        "userid":1928377,
+                        "img":"https://images.indianexpress.com/2013/12/c-raja-mohan21.jpg",
+                        "is_web_author":"no"
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":167763446,
+                        "name":"saurajitmazumdar",
+                        "slug":"saurajitmazumdar"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/columns/c-raja-mohan-writes-trumps-visit-to-asia-flux-in-us-china-ties-has-consequences-for-asian-nations-10332669/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"no",
+                  "is_paywall":"no",
+                  "is_date_paywall":"no",
+                  "is_exclusive":"yes",
+                  "show_published_time":"no",
+                  "is_premium_sections":"no",
+                  "displayStoryTime":"2026-02-13 11:13:34",
+                  "displayImageUrl":"https://images.indianexpress.com/2025/10/TRUMP20id.jpg",
+                  "duration":""
+               },
+               {
+                  "id":"10445598",
+                  "title":"Here is proof, from a natural experiment, that SIR carries a fatal design defect",
+                  "headline":"Here is proof, from a natural experiment, that SIR carries a fatal design defect",
+                  "post_date":"2025-12-30 06:02:10",
+                  "post_modified":"2025-12-30 18:46:35",
+                  "introduction":"The problem with the SIR, as we have kept saying, is not in the idea of an intensive revision of the voters’ list. The problem is with the two unprecedented and unnecessary design elements in the SIR — compulsion of enumeration forms and the requirement of proof of citizenship",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Columns",
+                  "posttype":"article",
+                  "slug":"here-is-proof-from-a-natural-experiment-that-sir-carries-a-fatal-design-defect-10445598",
+                  "display_author":[
+                     {
+                        "name":"Yogendra Yadav",
+                        "slug":"yogendra-yadav",
+                        "userid":2131868,
+                        "img":"https://images.indianexpress.com/2014/08/yogendra-yadav.jpg",
+                        "is_web_author":"no"
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":128456993,
+                        "name":"maneeshkarki02",
+                        "slug":"maneeshkarki02"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/columns/here-is-proof-from-a-natural-experiment-that-sir-carries-a-fatal-design-defect-10445598/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"yes",
+                  "is_paywall":"yes",
+                  "is_date_paywall":"yes",
+                  "is_exclusive":"yes",
+                  "show_published_time":"no",
+                  "is_premium_sections":"yes",
+                  "displayStoryTime":"2025-12-30 18:46:35",
+                  "displayImageUrl":"https://images.indianexpress.com/2025/12/Opinion4_30th-Dec.jpg",
+                  "duration":""
+               }
+            ]
+         },
+         {
+            "section_title":"BY INVITE",
+            "section_link":"",
+            "section_image":"",
+            "slug":"",
+            "sequence":5,
+            "block_type":"WIDGET_WITH_AUTHOR",
+            "items":[
+               {
+                  "id":"10437112",
+                  "title":"Endorsing Aravallis definition is flawed. Legal errors can be amended, but ecological destruction cannot",
+                  "headline":"Endorsing Aravallis definition is flawed. Legal errors can be amended, but ecological destruction cannot",
+                  "post_date":"2025-12-24 18:01:48",
+                  "post_modified":"2026-02-11 12:34:46",
+                  "introduction":"The Supreme Court has long stood as the ultimate guardian of India’s environmental legacy, a role that this judgment now risks diluting",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Columns",
+                  "posttype":"article",
+                  "slug":"aravallis-ecological-supreme-court-mining-10437112",
+                  "display_author":[
+                     {
+                        "name":"Debadityo Sinha",
+                        "slug":"debadityo-sinha",
+                        "userid":0,
+                        "img":"",
+                        "is_web_author":"no"
+                     },
+                     {
+                        "name":"Shaju Philip",
+                        "slug":"shaju-philip",
+                        "userid":1952072,
+                        "img":"https://images.indianexpress.com/2014/01/shajuphilip.jpg",
+                        "is_web_author":"no"
+                     },
+                     {
+                        "name":"Shubhajit Roy",
+                        "slug":"shubhajit-roy",
+                        "userid":1951102,
+                        "img":"https://images.indianexpress.com/2013/12/untitled-3.jpg",
+                        "is_web_author":"no"
+                     },
+                     {
+                        "name":"Lalmani Verma",
+                        "slug":"lalmani-verma",
+                        "userid":1952035,
+                        "img":"https://images.indianexpress.com/2013/12/for-profile2.jpg",
+                        "is_web_author":"no"
+                     },
+                     {
+                        "name":"Bashaarat Masood",
+                        "slug":"bashaarat-masood",
+                        "userid":1952020,
+                        "img":"https://images.indianexpress.com/2013/12/WhatsApp-Image-2023-07-02-at-7.54.32-AM.jpeg",
+                        "is_web_author":"no"
+                     },
+                     {
+                        "name":"Yogendra Yadav",
+                        "slug":"yogendra-yadav",
+                        "userid":2131868,
+                        "img":"https://images.indianexpress.com/2014/08/yogendra-yadav.jpg",
+                        "is_web_author":"no"
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":167763507,
+                        "name":"ieopinion",
+                        "slug":"ieopinion"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/columns/aravallis-ecological-supreme-court-mining-10437112/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"yes",
+                  "is_paywall":"yes",
+                  "is_date_paywall":"yes",
+                  "is_exclusive":"no",
+                  "show_published_time":"no",
+                  "is_premium_sections":"yes",
+                  "displayStoryTime":"2026-02-11 12:34:46",
+                  "displayImageUrl":"https://images.indianexpress.com/2025/12/Illegal-mining-is-a-major-concern-in-the-Aravalli-range.-Tashi.jpg",
+                  "duration":""
+               },
+               {
+                  "id":"10436766",
+                  "title":"'Bison Kaalamaadan' shows that the body is political long before it becomes athletic",
+                  "headline":"'Bison Kaalamaadan' shows that the body is political long before it becomes athletic",
+                  "post_date":"2025-12-24 15:17:02",
+                  "post_modified":"2025-12-27 07:24:44",
+                  "introduction":"What Selvaraj ultimately captures is a simple but unsettling truth: Love, in such worlds, is not merely emotional sustenance but a survival strategy",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"Columns",
+                  "posttype":"article",
+                  "slug":"bison-kaalamaadan-sports-kabbadi-caste-bias-10436766",
+                  "display_author":[
+                     {
+                        "name":"Neeraj Bunkar",
+                        "slug":"neeraj-bunkar",
+                        "userid":10399793,
+                        "img":"https://images.indianexpress.com/2025/12/Neeraj-Bunkar.jpeg?resize=450,450",
+                        "is_web_author":"no"
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":167763507,
+                        "name":"ieopinion",
+                        "slug":"ieopinion"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/columns/bison-kaalamaadan-sports-kabbadi-caste-bias-10436766/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"yes",
+                  "is_paywall":"yes",
+                  "is_date_paywall":"yes",
+                  "is_exclusive":"no",
+                  "show_published_time":"no",
+                  "is_premium_sections":"yes",
+                  "displayStoryTime":"2025-12-27 07:24:44",
+                  "displayImageUrl":"https://images.indianexpress.com/2025/09/Bison-Kaalamaadan-e1766570531586.jpg",
+                  "duration":""
+               }
+            ]
+         },
+         {
+            "section_title":"FORTY YEARS AGO",
+            "section_link":"https://indianexpress.com/wp-json/wp/v2/list/category/40-years-ago/",
+            "section_image":"",
+            "slug":"40-years-ago",
+            "sequence":8,
+            "block_type":"WIDGET_SINGLE_POST",
+            "items":[
+               {
+                  "id":"10508035",
+                  "title":"40 years ago February 02, 1986: Steep price rise",
+                  "headline":"40 years ago February 02, 1986: Steep price rise",
+                  "post_date":"2026-02-02 07:22:31",
+                  "post_modified":"2026-02-02 07:24:53",
+                  "introduction":"This is the front page of The Indian Express published on February 02, 1986.",
+                  "cat_prefix":"ie_section",
+                  "parentsection":"Opinion",
+                  "childsection":"40 Years Ago",
+                  "posttype":"article",
+                  "slug":"40-years-ago-february-02-1986-steep-price-rise-10508035",
+                  "display_author":[
+                     {
+                        "userid":0,
+                        "name":"Editorial",
+                        "slug":"noslug",
+                        "img":"https://images.indianexpress.com/2025/09/flame-icon-200.png",
+                        "is_web_author":""
+                     }
+                  ],
+                  "postauthor":[
+                     {
+                        "userid":128456993,
+                        "name":"maneeshkarki02",
+                        "slug":"maneeshkarki02"
+                     }
+                  ],
+                  "post_url":"https://indian-express-develop.go-vip.net/article/opinion/40-years-ago/40-years-ago-february-02-1986-steep-price-rise-10508035/",
+                  "liveblog":"no",
+                  "liveblog_new":"no",
+                  "is_sponsored":"no",
+                  "is_premium":"yes",
+                  "is_paywall":"yes",
+                  "is_date_paywall":"no",
+                  "is_exclusive":"yes",
+                  "show_published_time":"no",
+                  "is_premium_sections":"no",
+                  "displayStoryTime":"2026-02-02 07:24:53",
+                  "displayImageUrl":"https://images.indianexpress.com/2026/02/express-archive.jpg",
+                  "duration":""
+               }
+            ]
+         },
+         {
+            "section_title":"3 THINGS",
+            "section_link":"https://indianexpress.com/wp-json/wp/v2/list/podcasts/3-things/",
+            "section_image":"https://images.indianexpress.com/2024/11/three-things-2.jpg",
+            "slug":"3-things",
+            "sequence":9,
+            "block_type":"WIDGET_PODCAST",
+            "items":[
+               
+            ]
+         }
+      ]
+   }
+}

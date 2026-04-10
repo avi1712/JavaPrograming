@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["id", "phone_no", "name", "location", "courses", "class", "subject"],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "phone_no": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "courses": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "class": {
+      "type": "object",
+      "required": ["number", "section"],
+      "properties": {
+        "number": {
+          "type": "integer"
+        },
+        "section": {
+          "type": "string"
+        }
+      }
+    },
+    "subject": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["subjecNumber", "domain"],
+        "properties": {
+          "subjecNumber": {
+            "type": "string"
+          },
+          "domain": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{ "store" :{
+  "book": [
+    {
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "category": "Fiction",
+      "price": 10.99
+    },
+    {
+      "title": "1984",
+      "author": "George Orwell",
+      "category": "Dystopian",
+      "price": 8.99
+    },
+    {
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "category": "Science",
+      "price": 12.50
+    },
+    {
+      "title": "The Art of War",
+      "author": "Sun Tzu",
+      "category": "Philosophy",
+      "price": 6.75
+    },
+    {
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "category": "Classic",
+      "price": 9.95
+    }
+  ]
+}
+"compan_name":"rtyltd",
+"gst":"1234567"
+}

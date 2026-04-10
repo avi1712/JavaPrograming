@@ -1,0 +1,28 @@
+[ 
+	
+ [
+  {
+    "empId": "EMP01",
+    "firstName": "Shivangi",
+    "lastName": "Yadav",
+    "contacts": ["shivnangi.yadav@gmail.com", "8010476397"],
+    "gender": "male"
+  },
+  {
+    "empId": "EMP02",
+    "firstName": "Alvin",
+    "lastName": "Alexander",
+    "contacts": ["alvin.alexander@gmail.com", "8010476396"],
+    "gender": "male"
+  },
+  {
+    "empId": "EMP03",
+    "firstName": "Kuldeep",
+    "lastName": "kohli",
+    "contacts": ["kuldeep.kohli@gmail.com","8010476395"],
+    "gender": "male"
+  }
+  
+]
+]
+

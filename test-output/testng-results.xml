@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="18" total="19" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-20T15:09:07 IST" name="Default suite" finished-at="2026-03-20T15:09:12 IST" duration-ms="4369">
+    <groups>
+    </groups>
+    <test started-at="2026-03-20T15:09:07 IST" name="Default test" finished-at="2026-03-20T15:09:12 IST" duration-ms="4369">
+      <class name="practice.NumberProgramming">
+        <test-method signature="leapYear()[pri:0, instance:practice.NumberProgramming@465232e9]" started-at="2026-03-20T15:09:08 IST" name="leapYear" finished-at="2026-03-20T15:09:12 IST" duration-ms="4318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- leapYear -->
+      </class> <!-- practice.NumberProgramming -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

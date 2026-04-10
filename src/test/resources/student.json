@@ -1,0 +1,70 @@
+{
+  "students": [
+    {
+      "id": "2",
+      "name": "Brian Smith",
+      "location": "California",
+      "phone_no": "555-5678",
+      "courses": [
+        "History",
+        "Literature",
+        "Art"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Catherine Lee",
+      "location": "Texas",
+      "phone_no": "555-9012",
+      "courses": [
+        "Biology",
+        "Chemistry",
+        "English"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "David Kim",
+      "location": "Florida",
+      "phone_no": "555-3456",
+      "courses": [
+        "Economics",
+        "Statistics",
+        "Business Studies"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Ella Martinez",
+      "location": "Illinois",
+      "phone_no": "555-7890",
+      "courses": [
+        "Philosophy",
+        "Sociology",
+        "Political Science"
+      ]
+    },
+    {
+      "id": "e55c",
+      "phone_no": "555-1234",
+      "courses": [
+        "Mathematics",
+        "Physics",
+        "Computer Science"
+      ],
+      "name": "Alice Johnson",
+      "location": "New York"
+    },
+    {
+      "id": "b54a",
+      "phone_no": "555-1234",
+      "name": "Alice Johnson",
+      "location": "New York",
+      "courses": [
+        "Mathematics",
+        "Physics",
+        "Computer Science"
+      ]
+    }
+  ]
+}

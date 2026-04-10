@@ -1,0 +1,21 @@
+{
+  "id": "1",
+  "phone_no": "555-1234",
+  "courses": [
+    "Mathematics",
+    "Physics",
+    "Computer Science"
+  ],
+  "class": {
+    "number": 8,
+    "section": "udhav"
+  },
+  "subject": [
+    {
+      "subjecNumber": "10",
+      "domain": "cbse"
+    }
+  ],
+  "name": "Alice Johnson",
+  "location": "New York"
+}
